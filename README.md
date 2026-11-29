@@ -8,8 +8,6 @@ parameters** — roughly **40× fewer** than the 13.6M-parameter reference — a
 model beats the reference test score, and a 3-fold ensemble on the full 43k
 multi-hospital cohort reaches **0.5774**.
 
-[**Website**](https://vercel.com/new/git-import) ·
-[**Website**](https://vercel.com/new/git-import?project=https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification) ·
 [**Dataset**](../../releases) ·
 [**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf) ·
 [**Slides**](docs/BTP_Presentation.pdf)
@@ -55,7 +53,6 @@ eval/                 challenge scoring metric (inherited, BSD-2 — see NOTICE)
 slurm_codes/          Slurm job scripts
 results/              score CSVs, thresholds, per-patient predictions, curves
 docs/  paper/         presentation and paper (PDF + PPTX)
-app/ components/      Next.js website (deployed on Vercel)
 records_*.csv         cohort metadata and 10-fold split
 top_feats.npy         random-forest feature ranking
 ```
