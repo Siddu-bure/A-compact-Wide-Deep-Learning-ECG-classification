@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { site } from "@/lib/site";
+import { site } from "@/config/site";
 
 const links = [
   ["Method", "#method"],

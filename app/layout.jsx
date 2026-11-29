@@ -1,5 +1,5 @@
 import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
-import { site } from "@/lib/site";
+import { site } from "@/config/site";
 import "./globals.css";
 
 const serif = Instrument_Serif({

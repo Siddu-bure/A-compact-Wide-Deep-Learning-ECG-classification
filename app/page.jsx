@@ -6,7 +6,7 @@ import PerClassTable from "@/components/PerClassTable";
 import ResultsTabs from "@/components/ResultsTabs";
 import Terminal from "@/components/Terminal";
 import CopyButton from "@/components/CopyButton";
-import { site, numbers } from "@/lib/site";
+import { site, numbers } from "@/config/site";
 
 import perClass from "@/data/per-class.json";
 import training from "@/data/training.json";
