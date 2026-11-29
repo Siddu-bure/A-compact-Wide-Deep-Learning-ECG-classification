@@ -10,8 +10,7 @@ multi-hospital cohort reaches **0.5774**.
 
 [**Live Demo**](https://a-compact-wide-deep-learning-ecg-cl.vercel.app) ·
 [**Dataset**](../../releases) ·
-[**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf) ·
-[**Slides**](docs/BTP_Presentation.pdf)
+[**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf)
 
 ## Results
 
@@ -53,7 +52,6 @@ WDLT/feats/           wide-feature subsystem + precomputed per-hospital tables
 eval/                 challenge scoring metric (inherited, BSD-2 — see NOTICE)
 slurm_codes/          Slurm job scripts
 results/              score CSVs, thresholds, per-patient predictions, curves
-docs/  paper/         presentation and paper (PDF + PPTX)
 records_*.csv         cohort metadata and 10-fold split
 top_feats.npy         random-forest feature ranking
 ```
