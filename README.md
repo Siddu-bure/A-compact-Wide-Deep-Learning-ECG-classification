@@ -9,6 +9,7 @@ model beats the reference test score, and a 3-fold ensemble on the full 43k
 multi-hospital cohort reaches **0.5774**.
 
 [**Website**](https://vercel.com/new/git-import) ·
+[**Website**](https://vercel.com/new/git-import?project=https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification) ·
 [**Dataset**](../../releases) ·
 [**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf) ·
 [**Slides**](docs/BTP_Presentation.pdf)
