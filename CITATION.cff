@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the paper."
+title: "A Compact Wide and Deep NN-LSTM-Transformer Network for 12-Lead ECG Classification"
+authors:
+  - family-names: Bure
+    given-names: Siddardha
+    affiliation: Indian Institute of Technology Jodhpur
+  - family-names: Sake
+    given-names: Akshay
+    affiliation: Indian Institute of Technology Jodhpur
+  - family-names: Das
+    given-names: Debasis
+    affiliation: Indian Institute of Technology Jodhpur
+year: 2026
+license: MIT
+repository-code: "https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification"
+keywords:
+  - ECG
+  - 12-lead
+  - PhysioNet
+  - transformer
+  - LSTM
+  - wide and deep
