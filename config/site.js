@@ -19,6 +19,8 @@ export const site = {
     { name: "Debasis Das", role: "Computer Science & Engineering" },
   ],
   institution: "Indian Institute of Technology Jodhpur",
+  vercel:
+    "https://vercel.com/new/git-import?project=https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification",
 };
 
 export const numbers = {

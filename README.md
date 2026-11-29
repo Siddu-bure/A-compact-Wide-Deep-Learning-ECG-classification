@@ -8,7 +8,7 @@ parameters** — roughly **40× fewer** than the 13.6M-parameter reference — a
 model beats the reference test score, and a 3-fold ensemble on the full 43k
 multi-hospital cohort reaches **0.5774**.
 
-[**Website**](https://a-compact-wide-deep-learning-ecg.vercel.app) ·
+[**Website**](https://vercel.com/new/git-import) ·
 [**Dataset**](../../releases) ·
 [**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf) ·
 [**Slides**](docs/BTP_Presentation.pdf)
@@ -147,3 +147,15 @@ Derived data follows the Challenge's ODC-BY 1.0 terms. Cite PhysioNet.
 
 Our code: MIT (see [LICENSE](LICENSE)). Inherited components: BSD-2 (see
 [NOTICE](NOTICE)).
+
+---
+
+## Deploy to Vercel (optional but recommended)
+
+1.  Open <https://vercel.com/new/git-import>
+2.  Paste the repo URL: `https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification`
+3.  Framework: **Next.js** (auto-detected)
+4.  Click **Deploy**
+5.  After deploy, replace `https://your-vercel-url.vercel.app` in `app/layout.jsx` line 26 with your actual URL, and update `README.md` line 11.
+
+The site is fully static (Next.js `output: "export"`), so it will deploy in seconds with zero config.

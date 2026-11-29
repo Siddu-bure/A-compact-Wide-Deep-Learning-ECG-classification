@@ -23,7 +23,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://a-compact-wide-deep-learning-ecg.vercel.app"),
+  metadataBase: new URL("https://your-vercel-url.vercel.app"),
   title: site.title,
   description: site.description,
   openGraph: {
