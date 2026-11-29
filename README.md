@@ -134,7 +134,7 @@ Derived data follows the Challenge's ODC-BY 1.0 terms. Cite PhysioNet.
 ```bibtex
 @inproceedings{bure2026compact,
   title     = {A Compact Wide and Deep NN--LSTM--Transformer Network for 12-Lead ECG Classification},
-  author    = {Bure, Siddardha and Sake, Akshay and Das, Debasis},
+  author    = {Siddardha Bure and Akshay Sake and Debasis Das},
   year      = {2026},
   note      = {Indian Institute of Technology Jodhpur}
 }
