@@ -1,0 +1,48 @@
+{
+ "cpc": {
+  "single_345k": {
+   "Fbeta_measure": 0.2496,
+   "Gbeta_measure": 0.127,
+   "geom_mean": 0.1781,
+   "challenge_metric": 0.5377
+  },
+  "val_345k": {
+   "Fbeta_measure": 0.2918,
+   "Gbeta_measure": 0.1496,
+   "geom_mean": 0.2089,
+   "challenge_metric": 0.5069
+  },
+  "ensemble_or": {
+   "Fbeta_measure": 0.1493,
+   "Gbeta_measure": 0.0716,
+   "geom_mean": 0.1034,
+   "challenge_metric": 0.4636
+  },
+  "ensemble_mean": {
+   "Fbeta_measure": 0.2092,
+   "Gbeta_measure": 0.0908,
+   "geom_mean": 0.1379,
+   "challenge_metric": 0.5269
+  },
+  "ensemble_fine": {
+   "Fbeta_measure": 0.2354,
+   "Gbeta_measure": 0.0999,
+   "geom_mean": 0.1534,
+   "challenge_metric": 0.5639
+  }
+ },
+ "full": {
+  "ensemble_mean": {
+   "Fbeta_measure": 0.5109,
+   "Gbeta_measure": 0.2783,
+   "geom_mean": 0.3771,
+   "challenge_metric": 0.5737
+  },
+  "ensemble_fine": {
+   "Fbeta_measure": 0.5092,
+   "Gbeta_measure": 0.274,
+   "geom_mean": 0.3735,
+   "challenge_metric": 0.5774
+  }
+ }
+}

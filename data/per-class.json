@@ -1,0 +1,272 @@
+[
+ {
+  "code": "10370003",
+  "name": "pacing rhythm",
+  "abbr": "PR",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "111975006",
+  "name": "prolonged qt interval",
+  "abbr": "LQT",
+  "support": 1,
+  "auroc": 0.4412100456621004,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "164889003",
+  "name": "atrial fibrillation",
+  "abbr": "AF",
+  "support": 140,
+  "auroc": 0.961979065710409,
+  "f1": 0.8118081180811808,
+  "prec": 0.8396946564885496,
+  "recall": 0.7857142857142857
+ },
+ {
+  "code": "164890007",
+  "name": "atrial flutter",
+  "abbr": "AFL",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "164909002",
+  "name": "left bundle branch block",
+  "abbr": "LBBB",
+  "support": 24,
+  "auroc": 0.9204767487299728,
+  "f1": 0.07999999999999999,
+  "prec": 1.0,
+  "recall": 0.041666666666666664
+ },
+ {
+  "code": "164917005",
+  "name": "qwave abnormal",
+  "abbr": "QAb",
+  "support": 1,
+  "auroc": 0.5,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "164934002",
+  "name": "t wave abnormal",
+  "abbr": "TAb",
+  "support": 1,
+  "auroc": 0.9703196347031964,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "164947007",
+  "name": "prolonged pr interval",
+  "abbr": "LPR",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "17338001",
+  "name": "ventricular premature beats",
+  "abbr": "VPB",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "251146004",
+  "name": "low qrs voltages",
+  "abbr": "LQRSV",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "270492004",
+  "name": "1st degree av block",
+  "abbr": "IAVB",
+  "support": 80,
+  "auroc": 0.8228826850690087,
+  "f1": 0.11494252873563218,
+  "prec": 0.7142857142857143,
+  "recall": 0.0625
+ },
+ {
+  "code": "284470004",
+  "name": "premature atrial contraction",
+  "abbr": "PAC",
+  "support": 66,
+  "auroc": 0.8517356051264805,
+  "f1": 0.057971014492753624,
+  "prec": 0.6666666666666666,
+  "recall": 0.030303030303030304
+ },
+ {
+  "code": "39732003",
+  "name": "left axis deviation",
+  "abbr": "LAD",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "426177001",
+  "name": "sinus bradycardia",
+  "abbr": "SB",
+  "support": 1,
+  "auroc": 0.949771689497717,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "426627000",
+  "name": "bradycardia",
+  "abbr": "Brady",
+  "support": 15,
+  "auroc": 0.9152358855375097,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "426783006",
+  "name": "sinus rhythm",
+  "abbr": "SNR",
+  "support": 89,
+  "auroc": 0.9491672845491359,
+  "f1": 0.29357798165137616,
+  "prec": 0.8,
+  "recall": 0.1797752808988764
+ },
+ {
+  "code": "427084000",
+  "name": "sinus tachycardia",
+  "abbr": "STach",
+  "support": 14,
+  "auroc": 0.9234398278430723,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "427172004",
+  "name": "premature ventricular contractions",
+  "abbr": "PVC",
+  "support": 7,
+  "auroc": 0.9756978653530378,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "427393009",
+  "name": "sinus arrhythmia",
+  "abbr": "SA",
+  "support": 1,
+  "auroc": 0.6301369863013698,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "445118002",
+  "name": "left anterior fascicular block",
+  "abbr": "LAnFB",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "47665007",
+  "name": "right axis deviation",
+  "abbr": "RAD",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "59118001",
+  "name": "right bundle branch block",
+  "abbr": "RBBB",
+  "support": 178,
+  "auroc": 0.9297913552265675,
+  "f1": 0.7222222222222222,
+  "prec": 0.8013698630136986,
+  "recall": 0.6573033707865169
+ },
+ {
+  "code": "59931005",
+  "name": "t wave inversion",
+  "abbr": "TInv",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "63593006",
+  "name": "supraventricular premature beats",
+  "abbr": "SVPB",
+  "support": 3,
+  "auroc": 0.971395881006865,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "698252002",
+  "name": "nonspecific intraventricular conduction disorder",
+  "abbr": "NSIVCB",
+  "support": 0,
+  "auroc": null,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "713426002",
+  "name": "incomplete right bundle branch block",
+  "abbr": "IRBBB",
+  "support": 5,
+  "auroc": 0.8403669724770642,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ },
+ {
+  "code": "713427006",
+  "name": "complete right bundle branch block",
+  "abbr": "CRBBB",
+  "support": 4,
+  "auroc": 0.9965635738831614,
+  "f1": 0.0,
+  "prec": 0.0,
+  "recall": 0.0
+ }
+]
