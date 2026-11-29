@@ -149,14 +149,3 @@ Derived data follows the Challenge's ODC-BY 1.0 terms. Cite PhysioNet.
 Our code: MIT (see [LICENSE](LICENSE)). Inherited components: BSD-2 (see
 [NOTICE](NOTICE)).
 
----
-
-## Deploy to Vercel (optional but recommended)
-
-1.  Open <https://vercel.com/new/git-import>
-2.  Paste the repo URL: `https://github.com/Siddu-bure/A-compact-Wide-Deep-Learning-ECG-classification`
-3.  Framework: **Next.js** (auto-detected)
-4.  Click **Deploy**
-5.  After deploy, replace `https://your-vercel-url.vercel.app` in `app/layout.jsx` line 26 with your actual URL, and update `README.md` line 11.
-
-The site is fully static (Next.js `output: "export"`), so it will deploy in seconds with zero config.
