@@ -8,6 +8,7 @@ parameters** — roughly **40× fewer** than the 13.6M-parameter reference — a
 model beats the reference test score, and a 3-fold ensemble on the full 43k
 multi-hospital cohort reaches **0.5774**.
 
+[**Live Demo**](https://a-compact-wide-deep-learning-ecg-cl.vercel.app) ·
 [**Dataset**](../../releases) ·
 [**Paper**](paper/WideDeep_LSTM_Transformer_ECG.pdf) ·
 [**Slides**](docs/BTP_Presentation.pdf)
