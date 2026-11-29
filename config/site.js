@@ -11,7 +11,6 @@ export const site = {
   datasetSha:
     "19eafcd5c26b95ac833105c0bb91c36eba73a836f86fd876426258b16e6ced92",
   physionet: "https://physionet.org/content/challenge-2020/1.0.2/",
-  paper: "/docs/paper.pdf",
   authors: [
     { name: "Siddardha Bure", role: "School of AI & Data Science" },
     { name: "Akshay Sake", role: "Computer Science & Engineering" },

@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/paper", "destination": "/docs/paper.pdf" }
-  ]
-}
